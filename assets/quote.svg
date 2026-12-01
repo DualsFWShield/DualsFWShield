@@ -54,14 +54,14 @@
 
   <!-- Right Header Telemetry -->
   <circle cx="726" cy="24" r="3.5" fill="#20C20E" class="pulse" />
-  <text x="838" y="28" text-anchor="end" class="header">QUOTE #056/100</text>
+  <text x="838" y="28" text-anchor="end" class="header">QUOTE #047/100</text>
 
   <!-- Divider -->
   <line x1="20" y1="44" x2="840" y2="44" stroke="#21262D" stroke-width="1" />
 
   <!-- Quote Lines -->
-    <text x="38" y="80" class="quote">&quot;I have not failed. I simply found 10,000 ways that trigger a runtime</text>
-    <text x="38" y="106" class="quote">exception.&quot;<tspan class="cursor"> &#9608;</tspan></text>
+    <text x="38" y="80" class="quote">&quot;Supreme excellence consists in securing the network without any user</text>
+    <text x="38" y="106" class="quote">friction.&quot;<tspan class="cursor"> &#9608;</tspan></text>
 
   <!-- Bottom Footer Bar -->
   <line x1="20" y1="136" x2="840" y2="136" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 4" />
@@ -69,6 +69,6 @@
 
   <!-- Source Attribution -->
   <text x="834" y="158" text-anchor="end" class="source">
-    <tspan class="pink">// </tspan>SOURCE: THOMAS EDISON
+    <tspan class="pink">// </tspan>SOURCE: SUN TZU
   </text>
 </svg>
