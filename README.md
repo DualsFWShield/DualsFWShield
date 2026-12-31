@@ -82,16 +82,18 @@
         </p>
       </td>
       <td width="50%" valign="top">
-        <h3>🦀 <a href="https://github.com/DualsFWShield/DFWLogger">DFWLogger</a> &amp; <a href="https://github.com/DualsFWShield/PTZControl">PTZControl</a></h3>
+        <h3>🦀 <a href="https://github.com/DualsFWShield?tab=repositories&language=rust">Rust Native Systems Suite</a></h3>
         <p>
           <img src="https://img.shields.io/badge/Rust_1.85+-0D1117?style=flat-square&logo=rust&logoColor=F74C00&labelColor=161B22" alt="Rust" />
-          <img src="https://img.shields.io/badge/Windows_x64-0D1117?style=flat-square&logo=windows&logoColor=00F0FF&labelColor=161B22" alt="Windows" />
-          <a href="https://github.com/DualsFWShield/DFWLogger"><img src="https://img.shields.io/badge/REPO-Native_Systems-F74C00?style=flat-square&labelColor=161B22" alt="Rust Repos" /></a>
+          <img src="https://img.shields.io/badge/Windows_11_x64-0D1117?style=flat-square&logo=windows&logoColor=00F0FF&labelColor=161B22" alt="Windows" />
+          <a href="https://github.com/DualsFWShield?tab=repositories&language=rust"><img src="https://img.shields.io/badge/REPOS-Native_Systems-F74C00?style=flat-square&labelColor=161B22" alt="Rust Repos" /></a>
         </p>
         <p>
-          <b>Applications systèmes natives écrites en Rust :</b><br>
-          • <a href="https://github.com/DualsFWShield/DFWLogger"><b>DFWLogger</b></a> : Superviseur familial &amp; gardien de parc Windows léger et résilient.<br>
-          • <a href="https://github.com/DualsFWShield/PTZControl"><b>PTZControl</b></a> : Contrôleur <i>always-on-top</i> haute précision pour caméras PTZ et webcams (presets, focus optique, calibration image).
+          <b>Applications systèmes natives ultra-légères écrites en Rust :</b><br>
+- <a href="https://github.com/DualsFWShield/DFWAudio"><b>DFWAudio</b></a> : Routage audio complet avec câbles virtuels natifs.<br>
+- <a href="https://github.com/DualsFWShield/DFWOptimiser"><b>DFWOptimiser</b></a> : Optimiseur système tout-en-un pour Windows 11 (nettoyeur RAM, disque et optimiseur réseau).<br>
+- <a href="https://github.com/DualsFWShield/DFWGHUB"><b>DFWGHUB</b></a> : Remplacement léger et complet de Logitech G Hub avec fonctionnalités avancées.<br>
+- <a href="https://github.com/DualsFWShield/PTZControl"><b>PTZControl</b></a> : Contrôleur <i>always-on-top</i> haute précision pour caméras PTZ et webcams.
         </p>
       </td>
     </tr>
@@ -139,9 +141,9 @@
           <a href="https://modrinth.com/plugin/dfws-death-swap"><img src="https://img.shields.io/badge/Modrinth-DeathSwap-00F0FF?style=flat-square&labelColor=161B22" alt="DeathSwap" /></a>
         </p>
         <p>
-          • <a href="https://dfwcode.dualsfwshield.be/"><b>DFWCode</b></a> : Générateur de QR codes personnalisés • <a href="https://dualsfwshield.github.io/Image-obfuscator/"><b>Obscurify</b></a> : Obfuscation d'images<br>
-          • <a href="http://updown.dualsfwshield.be/"><b>UpDown</b></a> : Arbitrage &amp; scores de cartes avec export PDF • <a href="https://dualsfwshield.github.io/DFWS-Chess/"><b>DFWS-Chess</b></a> : Échecs &amp; IA<br>
-          • <a href="https://spotify.dualsfwshield.be/"><b>Spotify Wrapped Analyzer</b></a> • <a href="https://profiler.dualsfwshield.be/"><b>The Profiler</b></a> • <a href="https://github.com/DualsFWShield/DeathSwap"><b>DeathSwap</b></a> (Plugin Paper 1.21)
+- <a href="https://dfwcode.dualsfwshield.be/"><b>DFWCode</b></a> : Générateur de QR codes personnalisés • <a href="https://dualsfwshield.github.io/Image-obfuscator/"><b>Obscurify</b></a> : Obfuscation d'images<br>
+- <a href="http://updown.dualsfwshield.be/"><b>UpDown</b></a> : Arbitrage &amp; scores de cartes avec export PDF • <a href="https://dualsfwshield.github.io/DFWS-Chess/"><b>DFWS-Chess</b></a> : Échecs &amp; IA<br>
+- <a href="https://spotify.dualsfwshield.be/"><b>Spotify Wrapped Analyzer</b></a> • <a href="https://profiler.dualsfwshield.be/"><b>The Profiler</b></a> • <a href="https://github.com/DualsFWShield/DeathSwap"><b>DeathSwap</b></a> (Plugin Paper 1.21)
         </p>
       </td>
     </tr>
@@ -276,22 +278,23 @@ pub struct CyberOperator {
     pub handle: &'static str,
     pub host: &'static str,
     pub stack: [&'static str; 5],
-    pub flagship_builds: [&'static str; 6],
+    pub flagship_builds: [&'static str; 8],
     pub soundtrack: &'static str,
 }
 
 pub const NOAH: CyberOperator = CyberOperator {
     handle: "DualsFWShield",
-    host: "https://dualsfwshield.be",
+    host: "[https://dualsfwshield.be](https://dualsfwshield.be)",
     stack: ["Rust", "JavaScript", "HTML5/CSS3", "Vue.js", "Bash"],
-    flagship_builds: ["Beerdex", "DFWLogger", "PTZControl", "AetherShare", "VOID", "DFWMeteo"],
+    flagship_builds: [
+        "Beerdex",
+        "DFWAudio",
+        "DFWOptimiser",
+        "DFWGHUB",
+        "PTZControl",
+        "AetherShare",
+        "VOID",
+        "DFWMeteo",
+    ],
     soundtrack: "Synthwave & Phonk // 128 BPM",
 };
-```
-
-  </div>
-  <p align="center">
-    <sub>💡 <i>Tip: The terminal quote at the top rotates automatically every 6 hours from <a href="./quotes.json"><code>quotes.json</code></a> (100 custom pop-culture &amp; historical dev parodies) via GitHub Actions.</i></sub>
-  </p>
-  </details>
-</div>
