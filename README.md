@@ -12,12 +12,18 @@
   <br><br>
 
   <!-- DYNAMIC TERMINAL TYPING SVG -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=1000&color=20C20E&center=true&vCenter=true&width=600&lines=%3E+DualsFWShield+%2F%2F+Noah+Bruijninckx;%3E+Full-Stack+%26+Rust+Systems+Builder;%3E+Hacker+%C3%89thique+%26+Cyber+Security;%3E+Monteur+Vid%C3%A9o+%26+Cr%C3%A9ateur+3D;%3E+Passionn%C3%A9+d'IA+%26+Local-First+Web;%3E+Powered+by+Synthwave+%26+Phonk+%F0%9F%8E%A7" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=1000&color=20C20E&center=true&vCenter=true&width=600&lines=%3E+DualsFWShield+%2F%2F+Noah+Bruijninckx;%3E+Full-Stack+%26+Rust+Systems+Builder;%3E+DFWApps+Ecosystem+%26+Liquid+Glass+UI;%3E+Hacker+%C3%89thique+%26+Local-First+Web;%3E+Monteur+Vid%C3%A9o+%26+Cr%C3%A9ateur+3D;%3E+Powered+by+Synthwave+%26+Phonk+%F0%9F%8E%A7" alt="Typing SVG" />
 
   <!-- SOCIAL UPLINKS & LIVE VISITOR TELEMETRY -->
   <p>
     <a href="https://dualsfwshield.be">
       <img src="https://img.shields.io/badge/DUALSFWSHIELD.BE-0D1117?style=for-the-badge&logo=google-chrome&logoColor=CCFF00&labelColor=161B22" alt="Website dualsfwshield.be" />
+    </a>
+    <a href="https://ui.dualsfwshield.be/store">
+      <img src="https://img.shields.io/badge/DFWAPPS_STORE-0D1117?style=for-the-badge&logo=android&logoColor=20C20E&labelColor=161B22" alt="DFWApps Store" />
+    </a>
+    <a href="https://dualsfwshield.be/downloads/">
+      <img src="https://img.shields.io/badge/APK_HUB-0D1117?style=for-the-badge&logo=githubactions&logoColor=00F0FF&labelColor=161B22" alt="Downloads Hub" />
     </a>
     <a href="https://linkedin.com/in/noah-bruijninckx-930a80221">
       <img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&labelColor=161B22&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwRjBGRiI+PHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+" alt="LinkedIn" />
@@ -71,14 +77,17 @@
   <table>
     <tr>
       <td width="50%" valign="top">
-        <h3>🍺 <a href="https://beerdex.be">Beerdex</a> &amp; <a href="https://beerpedia.beerdex.be">Beerpedia</a></h3>
+        <h3>📦 <a href="https://ui.dualsfwshield.be/store">DFWApps Store</a> &amp; <a href="https://ui.dualsfwshield.be/">DFWS-Core</a></h3>
         <p>
-          <img src="https://img.shields.io/badge/PWA_%26_ANDROID-0D1117?style=flat-square&logo=google-play&logoColor=CCFF00&labelColor=161B22" alt="Google Play" />
-          <img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E&labelColor=161B22" alt="JS" />
-          <a href="https://beerdex.be"><img src="https://img.shields.io/badge/LAUNCH-beerdex.be-20C20E?style=flat-square&labelColor=161B22" alt="Launch Beerdex" /></a>
+          <img src="https://img.shields.io/badge/20+_APPS_ONLINE-0D1117?style=flat-square&logo=android&logoColor=20C20E&labelColor=161B22" alt="20+ Apps" />
+          <img src="https://img.shields.io/badge/CAPACITOR_CI-0D1117?style=flat-square&logo=capacitor&logoColor=00F0FF&labelColor=161B22" alt="Capacitor CI" />
+          <a href="https://ui.dualsfwshield.be/store"><img src="https://img.shields.io/badge/LAUNCH-Store_&_Core-CCFF00?style=flat-square&labelColor=161B22" alt="Launch Store" /></a>
         </p>
         <p>
-          <b>Le compagnon ultime de tout zythologue.</b> Scannez des codes-barres, débloquez des succès, gérez votre collection, explorez l'encyclopédie brassicole <a href="https://beerpedia.beerdex.be"><b>Beerpedia</b></a> et calculez votre taux d'alcoolémie (BAC) en temps réel. Disponible sur le web et Google Play (<a href="https://github.com/DualsFWShield/beerdex.be"><code>beerdex.be</code></a> / <a href="https://github.com/DualsFWShield/rustdex"><code>rustdex</code></a>).
+          <b>Écosystème unifié Web PWA &amp; Android APK (zéro télémétrie) :</b><br>
+- <a href="https://ui.dualsfwshield.be/store"><b>DFWApps Store</b></a> : Installez, mettez à jour, vérifiez les signatures et lancez toutes les apps Android de la suite.<br>
+- <a href="https://ui.dualsfwshield.be/"><b>DFWS-Core</b></a> : Socle Design System unifié (tokens, réfraction <i>Liquid Glass</i>, thème <i>Nothing OS</i> &amp; <b>DFWS Playground</b>).<br>
+- <a href="https://dualsfwshield.be/downloads/"><b>Downloads Hub</b></a> : Builds APK signés automatiquement via GitHub Actions.
         </p>
       </td>
       <td width="50%" valign="top">
@@ -91,59 +100,62 @@
         <p>
           <b>Applications systèmes natives ultra-légères écrites en Rust :</b><br>
 - <a href="https://github.com/DualsFWShield/DFWAudio"><b>DFWAudio</b></a> : Routage audio complet avec câbles virtuels natifs.<br>
-- <a href="https://github.com/DualsFWShield/DFWOptimiser"><b>DFWOptimiser</b></a> : Optimiseur système tout-en-un pour Windows 11 (nettoyeur RAM, disque et optimiseur réseau).<br>
-- <a href="https://github.com/DualsFWShield/DFWGHUB"><b>DFWGHUB</b></a> : Remplacement léger et complet de Logitech G Hub avec fonctionnalités avancées.<br>
+- <a href="https://github.com/DualsFWShield/DFWOptimiser"><b>DFWOptimiser</b></a> : Optimiseur système tout-en-un pour Windows 11 (RAM, disque et réseau).<br>
+- <a href="https://github.com/DualsFWShield/DFWGHUB"><b>DFWGHUB</b></a> : Remplacement léger et complet de Logitech G Hub avec fonctions avancées.<br>
 - <a href="https://github.com/DualsFWShield/PTZControl"><b>PTZControl</b></a> : Contrôleur <i>always-on-top</i> haute précision pour caméras PTZ et webcams.
         </p>
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <h3>🌌 <a href="https://share.dualsfwshield.be/">AetherShare</a></h3>
+        <h3>🍺 <a href="https://beerdex.be">Beerdex</a> &amp; <a href="https://beerpedia.beerdex.be">Beerpedia</a></h3>
         <p>
-          <img src="https://img.shields.io/badge/P2P_%2F_NFC_%2F_OPTICAL-0D1117?style=flat-square&logoColor=00F0FF&labelColor=161B22" alt="P2P" />
-          <img src="https://img.shields.io/badge/E2EE_Zero_Backend-0D1117?style=flat-square&logoColor=20C20E&labelColor=161B22" alt="Zero Backend" />
-          <a href="https://share.dualsfwshield.be/"><img src="https://img.shields.io/badge/LAUNCH-share.dualsfwshield.be-00F0FF?style=flat-square&labelColor=161B22" alt="Launch AetherShare" /></a>
+          <img src="https://img.shields.io/badge/PWA_%26_ANDROID-0D1117?style=flat-square&logo=google-play&logoColor=CCFF00&labelColor=161B22" alt="Google Play" />
+          <img src="https://img.shields.io/badge/100%25_Local--First-0D1117?style=flat-square&logoColor=20C20E&labelColor=161B22" alt="Local First" />
+          <a href="https://beerdex.be"><img src="https://img.shields.io/badge/LAUNCH-beerdex.be-20C20E?style=flat-square&labelColor=161B22" alt="Launch Beerdex" /></a>
         </p>
         <p>
-          <b>Serverless Omnishare (<a href="https://github.com/DualsFWShield/share"><code>share</code></a>).</b> Moteur de transfert de données multi-vecteurs (Peer-to-Peer, NFC et Optique) 100% client-side, chiffré de bout en bout (E2EE) et sans aucun serveur backend.
+          <b>Le compagnon ultime de tout zythologue.</b> Scannez des codes-barres, débloquez des succès, gérez votre collection, explorez l'encyclopédie brassicole <a href="https://beerpedia.beerdex.be"><b>Beerpedia</b></a> et calculez votre taux d'alcoolémie (BAC) en temps réel. Disponible sur le web, DFWApps Store et Google Play (<a href="https://github.com/DualsFWShield/beerdex.be"><code>beerdex.be</code></a> / <a href="https://github.com/DualsFWShield/rustdex"><code>rustdex</code></a>).
         </p>
       </td>
       <td width="50%" valign="top">
-        <h3>🎛️ <a href="https://filetransformer.dualsfwshield.be/">VOID // File Manipulator</a></h3>
+        <h3>🌌 <a href="https://share.dualsfwshield.be/">AetherShare</a> &amp; 🎛️ <a href="https://filetransformer.dualsfwshield.be/">VOID</a></h3>
         <p>
-          <img src="https://img.shields.io/badge/0%24_STACK-0D1117?style=flat-square&labelColor=161B22" alt="0$ Stack" />
-          <img src="https://img.shields.io/badge/100%25_Local-0D1117?style=flat-square&labelColor=161B22" alt="Local" />
-          <a href="https://filetransformer.dualsfwshield.be/"><img src="https://img.shields.io/badge/LAUNCH-filetransformer-FF2A85?style=flat-square&labelColor=161B22" alt="Launch VOID" /></a>
+          <img src="https://img.shields.io/badge/E2EE_Zero_Backend-0D1117?style=flat-square&logoColor=00F0FF&labelColor=161B22" alt="Zero Backend" />
+          <a href="https://share.dualsfwshield.be/"><img src="https://img.shields.io/badge/LAUNCH-AetherShare-00F0FF?style=flat-square&labelColor=161B22" alt="Launch AetherShare" /></a>
+          <a href="https://filetransformer.dualsfwshield.be/"><img src="https://img.shields.io/badge/LAUNCH-VOID-FF2A85?style=flat-square&labelColor=161B22" alt="Launch VOID" /></a>
         </p>
         <p>
-          <b>Multimedia Manipulation Suite (<a href="https://github.com/DualsFWShield/File-manipulator"><code>File-manipulator</code></a>).</b> Studio créatif <i>offline-first</i> exécuté 100% localement dans le navigateur pour appliquer des effets rétro, glitch et esthétiques sur images, vidéos, textures et audio en temps réel.
+- <a href="https://share.dualsfwshield.be/"><b>AetherShare</b></a> (<a href="https://github.com/DualsFWShield/share"><code>share</code></a>) : Transfert multi-vecteurs (P2P, NFC, Optique) 100% client-side, E2EE et sans backend.<br>
+- <a href="https://filetransformer.dualsfwshield.be/"><b>VOID // File Manipulator</b></a> : Studio créatif <i>offline-first</i> pour effets rétro, glitch et esthétiques sur images, vidéos, textures et audio en temps réel.
         </p>
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <h3>🌦️ <a href="https://dualsfwshield.github.io/DFWMeteo/">DFWMeteo</a> &amp; 🗺️ <a href="https://dualsfwshield.github.io/DFWMaps/">DFW Suite</a></h3>
+        <h3>🌦️ <a href="https://dualsfwshield.github.io/DFWMeteo/">DFWMeteo</a>, 🗺️ <a href="https://dualsfwshield.github.io/DFWMaps/">DFWMaps</a> &amp; Utilitaires</h3>
         <p>
           <a href="https://dualsfwshield.github.io/DFWMeteo/"><img src="https://img.shields.io/badge/DFWMeteo-12_Models-00F0FF?style=flat-square&labelColor=161B22" alt="DFWMeteo" /></a>
-          <a href="https://dualsfwshield.github.io/DFWMaps/"><img src="https://img.shields.io/badge/DFWMaps-Live-20C20E?style=flat-square&labelColor=161B22" alt="DFWMaps" /></a>
-          <a href="https://dualsfwshield.github.io/DFWDrive/"><img src="https://img.shields.io/badge/DFWDrive-Live-CCFF00?style=flat-square&labelColor=161B22" alt="DFWDrive" /></a>
+          <a href="https://dualsfwshield.github.io/DFWMaps/"><img src="https://img.shields.io/badge/DFWMaps-3D_Cockpit-20C20E?style=flat-square&labelColor=161B22" alt="DFWMaps" /></a>
+          <a href="https://dfwcode.dualsfwshield.be/"><img src="https://img.shields.io/badge/DFWCode-QR_Studio-CCFF00?style=flat-square&labelColor=161B22" alt="DFWCode" /></a>
         </p>
         <p>
-          <b><i>"Twelve skies. One forecast."</i></b> <a href="https://github.com/DualsFWShield/DFWMeteo"><b>DFWMeteo</b></a> fusionne 12 modèles météorologiques numériques (Open-Meteo) en une prévision unifiée et explicable, accompagné de <a href="https://github.com/DualsFWShield/DFWMaps"><b>DFWMaps</b></a>, <a href="https://github.com/DualsFWShield/DFWDrive"><b>DFWDrive</b></a> et <a href="http://dfwatch.dualsfwshield.be/"><b>DFWatch</b></a>.
+- <a href="https://github.com/DualsFWShield/DFWMeteo"><b>DFWMeteo</b></a> : 12 modèles météo numériques fusionnés en une prévision unifiée.<br>
+- <a href="https://github.com/DualsFWShield/DFWMaps"><b>DFWMaps</b></a> : Navigation cockpit 3D &amp; télémétrie • <a href="http://dfwatch.dualsfwshield.be/"><b>DFWatch</b></a> : Tracker séries &amp; watchlist.<br>
+- <a href="https://dfwcode.dualsfwshield.be/"><b>DFWCode</b></a> (QR vectoriels) • <b>DFWConv</b> (Analytics WhatsApp) • <b>DFWLabel</b> (Studio étiquettes) • <a href="https://github.com/DualsFWShield/DFWDrive"><b>DFWDrive</b></a>.
         </p>
       </td>
       <td width="50%" valign="top">
-        <h3>🛡️ <a href="https://dfwcode.dualsfwshield.be/">DFWCode</a>, <a href="https://dualsfwshield.github.io/Image-obfuscator/">Obscurify</a> &amp; Gaming</h3>
+        <h3>🛡️ Privacy, OSINT &amp; Gaming</h3>
         <p>
-          <a href="https://dfwcode.dualsfwshield.be/"><img src="https://img.shields.io/badge/DFWCode-QR_Engine-20C20E?style=flat-square&labelColor=161B22" alt="DFWCode" /></a>
-          <a href="https://dualsfwshield.github.io/Image-obfuscator/"><img src="https://img.shields.io/badge/Obscurify-Privacy-FF2A85?style=flat-square&labelColor=161B22" alt="Obscurify" /></a>
+          <a href="https://dualsfwshield.be/downloads/"><img src="https://img.shields.io/badge/DFWBlur-Privacy-FF2A85?style=flat-square&labelColor=161B22" alt="DFWBlur" /></a>
+          <a href="https://dualsfwshield.be/downloads/"><img src="https://img.shields.io/badge/DFWChess-Stockfish_WASM-CCFF00?style=flat-square&labelColor=161B22" alt="DFWChess" /></a>
           <a href="https://modrinth.com/plugin/dfws-death-swap"><img src="https://img.shields.io/badge/Modrinth-DeathSwap-00F0FF?style=flat-square&labelColor=161B22" alt="DeathSwap" /></a>
         </p>
         <p>
-- <a href="https://dfwcode.dualsfwshield.be/"><b>DFWCode</b></a> : Générateur de QR codes personnalisés • <a href="https://dualsfwshield.github.io/Image-obfuscator/"><b>Obscurify</b></a> : Obfuscation d'images<br>
-- <a href="http://updown.dualsfwshield.be/"><b>UpDown</b></a> : Arbitrage &amp; scores de cartes avec export PDF • <a href="https://dualsfwshield.github.io/DFWS-Chess/"><b>DFWS-Chess</b></a> : Échecs &amp; IA<br>
-- <a href="https://spotify.dualsfwshield.be/"><b>Spotify Wrapped Analyzer</b></a> • <a href="https://profiler.dualsfwshield.be/"><b>The Profiler</b></a> • <a href="https://github.com/DualsFWShield/DeathSwap"><b>DeathSwap</b></a> (Plugin Paper 1.21)
+- <b>DFWBlur</b> (ex-Obscurify) : Obfuscation d'images client-side via Web Workers • <a href="https://profiler.dualsfwshield.be/"><b>DFWProfiler</b></a> (OSINT) • <b>DFWPersona</b> (Psychométrie).<br>
+- <b>DFWBureacracy</b> : Jeu incrémental satirique • <a href="https://dualsfwshield.github.io/DFWS-Chess/"><b>DFWChess</b></a> : Échecs &amp; Stockfish WASM.<br>
+- <a href="http://updown.dualsfwshield.be/"><b>UpDown</b></a> (Arbitrage cartes) • <a href="https://github.com/DualsFWShield/DeathSwap"><b>DeathSwap</b></a> (Plugin Minecraft Paper 1.21).
         </p>
       </td>
     </tr>
@@ -162,10 +174,10 @@
       <td valign="center" width="46%">
         <h3><code>&gt;_ whoami --mission-brief</code></h3>
         <p>
-          🦀 <b>Systems &amp; Web:</b> Rust Native Apps &amp; Local-First Web Architecture<br><br>
+          🦀 <b>Systems &amp; Web:</b> Rust Native Apps, Capacitor Android &amp; Local-First Web<br><br>
+          🎨 <b>Ecosystem &amp; UI:</b> DFWApps Store &amp; DFWS-Core (Liquid Glass / Nothing OS)<br><br>
           🛡️ <b>Cyber &amp; Privacy:</b> Ethical Hacking, E2EE &amp; Client-Side Security<br><br>
           🤖 <b>Core R&amp;D:</b> Artificial Intelligence, LLM Agents &amp; Automation<br><br>
-          🎬 <b>Motion Lab:</b> Video Editing, 3D Blender &amp; Visual Identity<br><br>
           ⚡ <b>Fun Fact:</b> <i>I code 10x better with synthwave &amp; phonk on loop</i>
         </p>
       </td>
@@ -205,9 +217,9 @@
       <td align="center" width="50%" valign="top">
         <h4><code>[02] // FRAMEWORKS_&_AI_ENGINE</code></h4>
         <p>
+          <img src="https://img.shields.io/badge/Capacitor-0D1117?style=for-the-badge&logo=capacitor&logoColor=00F0FF&labelColor=161B22" alt="Capacitor" />
           <img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=node.js&logoColor=43853D&labelColor=161B22" alt="Node.js" />
           <img src="https://img.shields.io/badge/Vue.js-0D1117?style=for-the-badge&logo=vue.js&logoColor=4FC08D&labelColor=161B22" alt="Vue.js" />
-          <img src="https://img.shields.io/badge/Express.js-0D1117?style=for-the-badge&logo=express&logoColor=00F0FF&labelColor=161B22" alt="Express.js" />
           <img src="https://img.shields.io/badge/Three.js-0D1117?style=for-the-badge&logo=threedotjs&logoColor=FFFFFF&labelColor=161B22" alt="Three.js" />
           <img src="https://img.shields.io/badge/TensorFlow-0D1117?style=for-the-badge&logo=tensorflow&logoColor=FF6F00&labelColor=161B22" alt="TensorFlow" />
           <img src="https://img.shields.io/badge/PyTorch-0D1117?style=for-the-badge&logo=pytorch&logoColor=EE4C2C&labelColor=161B22" alt="PyTorch" />
@@ -219,19 +231,19 @@
         <h4><code>[03] // CLOUD_DB_&_INFRA</code></h4>
         <p>
           <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032&labelColor=161B22" alt="Git" />
+          <img src="https://img.shields.io/badge/GitHub_Actions-0D1117?style=for-the-badge&logo=githubactions&logoColor=00F0FF&labelColor=161B22" alt="GitHub Actions" />
           <img src="https://img.shields.io/badge/Firebase-0D1117?style=for-the-badge&logo=firebase&logoColor=FFCA28&labelColor=161B22" alt="Firebase" />
           <img src="https://img.shields.io/badge/Google_Cloud-0D1117?style=for-the-badge&logo=google-cloud&logoColor=4285F4&labelColor=161B22" alt="Google Cloud" />
           <img src="https://img.shields.io/badge/MariaDB-0D1117?style=for-the-badge&logo=mariadb&logoColor=00F0FF&labelColor=161B22" alt="MariaDB" />
-          <img src="https://img.shields.io/badge/WordPress-0D1117?style=for-the-badge&logo=wordpress&logoColor=21759B&labelColor=161B22" alt="WordPress" />
         </p>
       </td>
       <td align="center" width="50%" valign="top">
         <h4><code>[04] // CREATIVE_&_3D_STUDIO</code></h4>
         <p>
+          <img src="https://img.shields.io/badge/DaVinci_Resolve-0D1117?style=for-the-badge&logo=davinciresolve&logoColor=FF2A85&labelColor=161B22" alt="DaVinci Resolve" />
           <img src="https://img.shields.io/badge/Blender-0D1117?style=for-the-badge&logo=blender&logoColor=F5792A&labelColor=161B22" alt="Blender" />
           <img src="https://img.shields.io/badge/GIMP-0D1117?style=for-the-badge&logo=gimp&logoColor=5C5543&labelColor=161B22" alt="GIMP" />
           <img src="https://img.shields.io/badge/Inkscape-0D1117?style=for-the-badge&logo=inkscape&logoColor=FFFFFF&labelColor=161B22" alt="Inkscape" />
-          <img src="https://img.shields.io/badge/Video_Editing-0D1117?style=for-the-badge&logo=youtube-studio&logoColor=FF2A85&labelColor=161B22" alt="Video Editing" />
         </p>
       </td>
     </tr>
@@ -277,16 +289,20 @@
 pub struct CyberOperator {
     pub handle: &'static str,
     pub host: &'static str,
-    pub stack: [&'static str; 5],
-    pub flagship_builds: [&'static str; 8],
+    pub store: &'static str,
+    pub stack: [&'static str; 6],
+    pub flagship_builds: [&'static str; 10],
     pub soundtrack: &'static str,
 }
 
 pub const NOAH: CyberOperator = CyberOperator {
     handle: "DualsFWShield",
     host: "[https://dualsfwshield.be](https://dualsfwshield.be)",
-    stack: ["Rust", "JavaScript", "HTML5/CSS3", "Vue.js", "Bash"],
+    store: "[https://ui.dualsfwshield.be/store](https://ui.dualsfwshield.be/store)",
+    stack: ["Rust", "JavaScript", "HTML5/CSS3", "Capacitor", "Vue.js", "Bash"],
     flagship_builds: [
+        "DFWApps Store",
+        "DFWS-Core",
         "Beerdex",
         "DFWAudio",
         "DFWOptimiser",
